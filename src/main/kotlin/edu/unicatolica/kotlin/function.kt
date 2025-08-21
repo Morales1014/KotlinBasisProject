@@ -65,10 +65,6 @@ fun loopsDemo() {
     } while (y < 1)
     println()
 
-    /**
-     * Calcula el promedio de 3 notas verificando que cada una esté en [1.0, 5.0].
-     * Lanza IllegalArgumentException si alguna está fuera de rango.
-     */
     fun promedioTresAsignaturas(n1: Double, n2: Double, n3: Double): Double {
         val notas = listOf(n1, n2, n3)
         require(notas.all { it in 1.0..5.0 }) {
